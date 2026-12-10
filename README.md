@@ -4,7 +4,7 @@
 
 I build practical intelligent systems that connect software with real hardware: embedded devices, robotic platforms, automation tools, computer-vision pipelines, and simulation-driven mechanical prototypes.
 
-[Email](mailto:zreikzein@gmail.com) | [Website](https://portfolio-zreikzein.zreikzein.chatgpt.site) | [Resumé](https://portfolio-zreikzein.zreikzein.chatgpt.site/resume.html) | [LinkedIn](https://www.linkedin.com/in/zein-alabdin-zreik/) | [Upwork](https://www.upwork.com/freelancers/~017d8e9f51938c78c9)
+[Email](mailto:zreikzein@gmail.com) | [Website](https://portfolio.zreikzein.chatgpt.site) | [Resumé](https://portfolio.zreikzein.chatgpt.site/resume.html) | [LinkedIn](https://www.linkedin.com/in/zein-alabdin-zreik/) | [Upwork](https://www.upwork.com/freelancers/~017d8e9f51938c78c9)
 
 ---
 
